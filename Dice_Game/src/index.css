@@ -163,10 +163,10 @@
 }
 
 /* Third One */
-.Dice.Dice3 .InnerDice1,.Dice.Dice3 .InnerDice2,.Dice.Dice3 .InnerDice4{
+.Dice.Dice3 .InnerDice2,.Dice.Dice3 .InnerDice4,.Dice.Dice3 .InnerDice5{
   display: none;
 }
-.Dice.Dice3 .InnerDice3 {
+.Dice.Dice3 .InnerDice1,.Dice.Dice3 .InnerDice3,.Dice.Dice3 .InnerDice6{
     display: block;
     background-color: black;
     width: 18px;
@@ -175,20 +175,20 @@
     border-radius: 50%;
 }
 
-.Dice.Dice3 .InnerDice5,.Dice.Dice2 .InnerDice6{
-     background-color: black;
-  width: 18px;
-  height: 18px;
-  border: 1px solid black;
-  border-radius: 50%;
+.Dice.Dice3 .InnerDice:nth-child(2) {
+    justify-content: center;
 }
+.Dice.Dice3 .InnerDice:nth-child(3) {
+    justify-content: flex-end;
+}
+
 
 /* Fourth One */
 
 .Dice.Dice4 .InnerDice4 , .Dice.Dice4 .InnerDice3{
    display: none;
 }
-.Dice.Dice4 .InnerDice5,.Dice.Dice2 .InnerDice6,.Dice.Dice4 .InnerDice1,.Dice.Dice4 .InnerDice2{
+.Dice.Dice4 .InnerDice5,.Dice.Dice4.InnerDice6,.Dice.Dice4 .InnerDice1,.Dice.Dice4 .InnerDice2{
      background-color: black;
   width: 18px;
   height: 18px;

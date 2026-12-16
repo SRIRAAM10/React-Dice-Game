@@ -15,28 +15,28 @@ function Game() {
     switch (choice){
       case 1:
         setTimeout(()=>dice.className="Dice Dice1",2000)
-        setTimeout(()=>alert("You Got 1"),2000)
+        setTimeout(()=>alert("You Got 1"),3000)
         break
       case 2:
           setTimeout(()=>dice.className="Dice Dice2",2000)
         
-        setTimeout(()=>alert("You Got 2"),2000)
+        setTimeout(()=>alert("You Got 2"),3000)
         break
       case 3:
         setTimeout(()=>dice.className="Dice Dice3",2000)
-       setTimeout(()=>alert("You Got 3"),2000)
+       setTimeout(()=>alert("You Got 3"),3000)
         break
       case 4:
          setTimeout(()=>dice.className="Dice Dice4",2000)
-         setTimeout(()=>alert("You Got 4"),2000)
+         setTimeout(()=>alert("You Got 4"),3000)
         break
       case 5:
          setTimeout(()=>dice.className="Dice Dice5",2000)
-         setTimeout(()=>alert("You Got 5"),2000)
+         setTimeout(()=>alert("You Got 5"),3000)
         break
       case 6:
         setTimeout(()=>dice.className="Dice Dice6",2000)
-        setTimeout(()=>alert("You Got 6"),2000)
+        setTimeout(()=>alert("You Got 6"),3000)
         break
       
       
