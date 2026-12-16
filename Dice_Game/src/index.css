@@ -1,0 +1,201 @@
+*{
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+/* Default */
+.Dice{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+ margin: auto;
+ align-items: center;
+ margin-top: 100px;
+ border: 1px solid black;
+ border-radius: 20px;
+  width: 300px;
+  height: 300px;
+ background:linear-gradient(to right,rgb(190, 185, 185),grey);
+   transition: all 2s ease-in;
+}
+
+.Dice_header{
+   background:linear-gradient(to right,rgb(190, 185, 185),grey);
+   
+}
+.InnerDice{
+
+  justify-content: space-between;
+  align-items: center;
+  width: 75%;
+  height: 33.33%;
+  background: transparent;
+}
+.InnerDice1,.InnerDice2,.InnerDice3,.InnerDice4,.InnerDice5,.InnerDice6{
+ background-color: black;
+  width: 18px;
+  height: 18px;
+  border: 1px solid black;
+  border-radius: 50%;
+ 
+}
+
+/* First One */
+.Dice.Dice1{
+    display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+ margin: auto;
+ align-items: center;
+ margin-top: 100px;
+ border: 1px solid black;
+ border-radius: 20px;
+  width: 300px;
+  height: 300px;
+ background:linear-gradient(to right,rgb(190, 185, 185),grey);
+   transition: all 2s ease-in;
+
+}
+.Dice.Dice1 .InnerDice1,
+.Dice.Dice1 .InnerDice2,
+.Dice.Dice1 .InnerDice4,
+.Dice.Dice1 .InnerDice6,
+.Dice.Dice1 .InnerDice5 {
+    display: none;
+}
+
+.Dice.Dice1 .InnerDice:nth-child(2) {
+    justify-content: center;
+}
+
+.Dice.Dice1 .InnerDice3 {
+    display: block;
+    background-color: black;
+    width: 18px;
+    height: 18px;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+
+/* Sixth One */
+.Dice.Dice6{
+    display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+ margin: auto;
+ align-items: center;
+ margin-top: 100px;
+ border: 1px solid black;
+ border-radius: 20px;
+  width: 300px;
+  height: 300px;
+ background:linear-gradient(to right,rgb(190, 185, 185),grey);
+   transition: all 2s ease-in;
+
+}
+.Dice.Dice6 .InnerDice1,
+.Dice.Dice6 .InnerDice2,
+.Dice.Dice6 .InnerDice3,
+.Dice.Dice6 .InnerDice4,
+.Dice.Dice6 .InnerDice6,
+.Dice.Dice6 .InnerDice5{
+   background-color: black;
+  width: 18px;
+  height: 18px;
+  border: 1px solid black;
+  border-radius: 50%;
+ 
+    
+}
+
+/* Fifth One */
+
+.Dice.Dice5{
+    display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+ margin: auto;
+ align-items: center;
+ margin-top: 100px;
+ border: 1px solid black;
+ border-radius: 20px;
+  width: 300px;
+  height: 300px;
+ background:linear-gradient(to right,rgb(190, 185, 185),grey);
+   transition: all 2s ease-in;
+
+}
+.Dice.Dice5 .InnerDice1,
+.Dice.Dice5 .InnerDice2,
+.Dice.Dice5 .InnerDice5, 
+.Dice.Dice5 .InnerDice6{
+   display: block;
+}
+
+.Dice.Dice5 .InnerDice:nth-child(2) {
+    justify-content: center;
+}
+
+.Dice.Dice5 .InnerDice3 {
+    display: block;
+    background-color: black;
+    width: 18px;
+    height: 18px;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+.Dice.Dice5 .InnerDice4 {
+   display: none;
+}
+
+/* Second one */
+.Dice.Dice2 .InnerDice1,.Dice.Dice2 .InnerDice2,.Dice.Dice2 .InnerDice5,.Dice.Dice2 .InnerDice6{
+  display:none
+}
+.Dice.Dice2 .InnerDice3,.Dice.Dice2 .InnerDice4{
+     background-color: black;
+  width: 18px;
+  height: 18px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+/* Third One */
+.Dice.Dice3 .InnerDice1,.Dice.Dice3 .InnerDice2,.Dice.Dice3 .InnerDice4{
+  display: none;
+}
+.Dice.Dice3 .InnerDice3 {
+    display: block;
+    background-color: black;
+    width: 18px;
+    height: 18px;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+
+.Dice.Dice3 .InnerDice5,.Dice.Dice2 .InnerDice6{
+     background-color: black;
+  width: 18px;
+  height: 18px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+/* Fourth One */
+
+.Dice.Dice4 .InnerDice4 , .Dice.Dice4 .InnerDice3{
+   display: none;
+}
+.Dice.Dice4 .InnerDice5,.Dice.Dice2 .InnerDice6,.Dice.Dice4 .InnerDice1,.Dice.Dice4 .InnerDice2{
+     background-color: black;
+  width: 18px;
+  height: 18px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+
+
+
